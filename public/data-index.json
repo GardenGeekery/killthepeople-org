@@ -1,0 +1,492 @@
+[
+ {
+  "slug": "altria-philip-morris",
+  "title": "Altria Group / Philip Morris USA",
+  "kind": "Entity",
+  "type": "Company",
+  "category": "addictive-products",
+  "evidence": "Court record",
+  "desc": "The largest U.S. cigarette manufacturer (Marlboro). Named defendant group in the state lawsuits that produced the 1998 Master Settlement Agreement, and defendant in the federal racketeering case decided in 2006.",
+  "url": "/entities/altria-philip-morris/"
+ },
+ {
+  "slug": "nicotine",
+  "title": "Nicotine (addictive product profile)",
+  "kind": "Entity",
+  "type": "Substance",
+  "category": "addictive-products",
+  "evidence": "Established fact",
+  "desc": "The addictive alkaloid in tobacco and vaping products. The U.S. Surgeon General concluded in 1988 that nicotine is addictive, comparable in addiction liability to heroin and cocaine by the criteria then applied — a finding tobacco companies had privately documented while publicly contesting it.",
+  "url": "/entities/nicotine/"
+ },
+ {
+  "slug": "purdue-pharma",
+  "title": "Purdue Pharma L.P.",
+  "kind": "Entity",
+  "type": "Company",
+  "category": "pharmaceuticals-healthcare",
+  "evidence": "Court record",
+  "desc": "Maker of OxyContin (extended-release oxycodone). Pleaded guilty in federal court in 2020 to three felony counts as part of a U.S. Department of Justice resolution exceeding $8 billion in nominal penalties and forfeiture, and agreed to dissolution in its existing form.",
+  "url": "/entities/purdue-pharma/"
+ },
+ {
+  "slug": "phrma",
+  "title": "Pharmaceutical Research and Manufacturers of America (PhRMA)",
+  "kind": "Entity",
+  "type": "Trade association",
+  "category": "pharmaceuticals-healthcare",
+  "evidence": "Documented lobbying",
+  "desc": "The branded-drug industry trade association. Federal lobbying disclosure aggregates compiled by OpenSecrets list PhRMA as the single largest individual lobbying client in 2024, at about $31.7 million reported.",
+  "url": "/entities/phrma/"
+ },
+ {
+  "slug": "pfizer",
+  "title": "Pfizer Inc.",
+  "kind": "Entity",
+  "type": "Company",
+  "category": "pharmaceuticals-healthcare",
+  "evidence": "Established fact",
+  "desc": "A large pharmaceutical company whose COVID-19 mRNA vaccine (Comirnaty, co-developed with BioNTech) showed about 95% efficacy against symptomatic COVID-19 in the pivotal randomised trial published in NEJM in 2020. Included here as the counterweight our standards require: this sector produced both documented misconduct cases and documented, trial-proven benefit.",
+  "url": "/entities/pfizer/"
+ },
+ {
+  "slug": "mrna-covid-vaccines",
+  "title": "mRNA COVID-19 vaccines (product class)",
+  "kind": "Entity",
+  "type": "Product",
+  "category": "pharmaceuticals-healthcare",
+  "evidence": "Peer-reviewed research",
+  "desc": "Products authorised/deployed from late 2020. Large randomised trials demonstrated high efficacy against symptomatic disease in the pre-Omicron period; effectiveness declined/varied against infection with variants while protection against severe outcomes was more durable in observational studies.",
+  "url": "/entities/mrna-covid-vaccines/"
+ },
+ {
+  "slug": "3m",
+  "title": "3M Company",
+  "kind": "Entity",
+  "type": "Company",
+  "category": "chemicals-plastics",
+  "evidence": "Court record",
+  "desc": "Major PFAS manufacturer (including Scotchgard chemistry and aqueous film-forming foam components) and party to the largest U.S. public-water-supplier PFAS settlement. 3M announced its exit from PFAS manufacturing by the end of 2025; the settlement was publicly described as a pre-tax present-value commitment of up to $10.3 billion over 13 years (nominal cap $12.5bn).",
+  "url": "/entities/3m/"
+ },
+ {
+  "slug": "dupont-chemours",
+  "title": "DuPont / Chemours",
+  "kind": "Entity",
+  "type": "Company",
+  "category": "chemicals-plastics",
+  "evidence": "Court record",
+  "desc": "DuPont developed Teflon (PTFE) chemistry from 1938 and manufactured PFOA (GenX family predecessor processing aid) for decades; its fluoroproducts business was spun off as Chemours in 2015. Both were defendants in the multi-district AFFF/public-water litigation and in state PFAS settlements, including a New Jersey settlement package approved in 2026 valued at over $2 billion for the DuPont entities.",
+  "url": "/entities/dupont-chemours/"
+ },
+ {
+  "slug": "pfas",
+  "title": "PFAS (per- and polyfluoroalkyl substances)",
+  "kind": "Entity",
+  "type": "Substance class",
+  "category": "chemicals-plastics",
+  "evidence": "Established fact",
+  "desc": "A class of thousands of synthetic chemicals defined by carbon-fluorine bonds; many are extremely persistent ('forever chemicals'). Health evidence is strongest for PFOA and PFOS: the C8 Science Panel found probable links to kidney/testicular cancer, thyroid disease, high cholesterol and immune/ulcerative-colitis-related outcomes; IARC classified PFOA as carcinogenic to humans (Group 1) in 2023. Evidence for thousands of other PFAS is incomplete and an active research area.",
+  "url": "/entities/pfas/"
+ },
+ {
+  "slug": "tetraethyl-lead",
+  "title": "Tetraethyl lead (leaded-petrol additive)",
+  "kind": "Entity",
+  "type": "Substance",
+  "category": "chemicals-plastics",
+  "evidence": "Established fact",
+  "desc": "An anti-knock gasoline additive introduced commercially in 1923 by General Motors' Ethyl enterprise. Lead is a known neurotoxin with no established safe threshold for children's neurodevelopment; occupational poisonings at production plants were documented in 1924–25, and the U.S. phased lead out of on-road gasoline between the 1970s and 1996 following EPA regulation upheld in court.",
+  "url": "/entities/tetraethyl-lead/"
+ },
+ {
+  "slug": "ethyl-corporation",
+  "title": "Ethyl Corporation (historical)",
+  "kind": "Entity",
+  "type": "Company",
+  "category": "fossil-fuels-climate",
+  "evidence": "Government finding",
+  "desc": "Formed in the 1920s by General Motors and Standard Oil of New Jersey interests (with DuPont as manufacturing partner) to produce and sell tetraethyl lead. GM and Standard sold their stakes in 1962; Ethyl continued selling lead additives abroad after the U.S. phase-out.",
+  "url": "/entities/ethyl-corporation/"
+ },
+ {
+  "slug": "exxonmobil",
+  "title": "Exxon Mobil Corporation",
+  "kind": "Entity",
+  "type": "Company",
+  "category": "fossil-fuels-climate",
+  "evidence": "Documented lobbying",
+  "desc": "The largest U.S. oil company by market value. Subject of the best-documented internal-climate-research record in the industry: memos and research programmes from 1977–1980s acknowledging CO2-driven warming risks, followed by industry doubt-amplification efforts in the late 1980s–1990s.",
+  "url": "/entities/exxonmobil/"
+ },
+ {
+  "slug": "american-petroleum-institute",
+  "title": "American Petroleum Institute (API)",
+  "kind": "Entity",
+  "type": "Trade association",
+  "category": "fossil-fuels-climate",
+  "evidence": "Documented lobbying",
+  "desc": "The principal U.S. oil and gas trade association. Reported $6.25 million in federal lobbying in 2024 (OpenSecrets Oil & Gas client table) — modest beside its convening role: API task forces coordinated member-company climate research from 1979, and a 1998 API communications plan (reported by UCS/InsideClimate News from the documents) aimed to make average citizens recognise 'uncertainties in climate science.'",
+  "url": "/entities/american-petroleum-institute/"
+ },
+ {
+  "slug": "global-climate-coalition",
+  "title": "Global Climate Coalition (1989–2002, historical)",
+  "kind": "Entity",
+  "type": "Trade association",
+  "category": "fossil-fuels-climate",
+  "evidence": "Investigative journalism",
+  "desc": "An industry alliance founded in 1989, with Exxon among its founders/leaders per InsideClimate News' document-based history, created to oppose government action on greenhouse gases. It disbanded in 2002.",
+  "url": "/entities/global-climate-coalition/"
+ },
+ {
+  "slug": "american-fuel-petrochemical-manufacturers",
+  "title": "American Fuel & Petrochemical Manufacturers (AFPM)",
+  "kind": "Entity",
+  "type": "Trade association",
+  "category": "fossil-fuels-climate",
+  "evidence": "Documented lobbying",
+  "desc": "Refiners' trade association and the second-largest individual federal lobbying client in 2024 at $27.6 million reported (OpenSecrets). OpenSecrets reported AFPM ramped up spending by almost $20 million in 2024 as EPA introduced stronger fossil-fuel emissions rules — a documented temporal association, which we report as such and not as proof of any single regulatory outcome.",
+  "url": "/entities/american-fuel-petrochemical-manufacturers/"
+ },
+ {
+  "slug": "sugar-research-foundation",
+  "title": "Sugar Research Foundation (now Sugar Association)",
+  "kind": "Entity",
+  "type": "Trade association",
+  "category": "food-agriculture",
+  "evidence": "Peer-reviewed research",
+  "desc": "Sugar industry trade group that initiated and funded 'Project 226' — the Harvard literature review published in NEJM in 1967 that downplayed sucrose as a coronary risk factor and singled out fat/cholesterol. The funding and the Foundation's role (setting the objective, contributing articles, receiving drafts) were not disclosed in the publication.",
+  "url": "/entities/sugar-research-foundation/"
+ },
+ {
+  "slug": "asbestos",
+  "title": "Asbestos (mineral fibre)",
+  "kind": "Entity",
+  "type": "Substance",
+  "category": "chemicals-plastics",
+  "evidence": "Established fact",
+  "desc": "Naturally occurring fibrous silicate minerals once widely used for fire resistance and insulation. Inhalation is causally linked to asbestosis, lung cancer and mesothelioma. Hazard was documented in medical and industry contexts from the early 20th century; U.S. use declined sharply from the late 1970s, EPA's 1989 ban was mostly vacated in 1991 (Corrosion Proof Fittings v. EPA), and EPA banned ongoing chrysotile uses in 2024 with phase-out periods.",
+  "url": "/entities/asbestos/"
+ },
+ {
+  "slug": "johns-manville",
+  "title": "Johns-Manville Corporation (historical)",
+  "kind": "Entity",
+  "type": "Company",
+  "category": "chemicals-plastics",
+  "evidence": "Court record",
+  "desc": "Once the largest U.S. asbestos manufacturer. Filed for Chapter 11 bankruptcy in August 1982 facing tens of thousands of personal-injury claims; its Manville Personal Injury Settlement Trust (operating from 1988) became the model for later asbestos trusts.",
+  "url": "/entities/johns-manville/"
+ },
+ {
+  "slug": "flint-water-crisis",
+  "title": "Flint Water Crisis (policy failure record)",
+  "kind": "Entity",
+  "type": "Policy / event",
+  "category": "water-beverages",
+  "evidence": "Government finding",
+  "desc": "In April 2014, Flint, Michigan switched its water source to the Flint River under state emergency management without corrosion-control treatment required by the Lead and Copper Rule. Corrosive water leached lead from service lines. Independent testing (Virginia Tech) and a paediatric study (Dr Mona Hanna-Attisha) documented elevated exposure in 2015; Michigan declared a public-health emergency in January 2016 and Flint reconnected to Detroit water in October 2015 (treatment corrections preceded full reconnection timelines in state records).",
+  "url": "/entities/flint-water-crisis/"
+ },
+ {
+  "slug": "lockheed-martin",
+  "title": "Lockheed Martin Corporation",
+  "kind": "Entity",
+  "type": "Company",
+  "category": "weapons-conflict",
+  "evidence": "Documented lobbying",
+  "desc": "The largest U.S. defence contractor by revenue, prime contractor on programmes including the F-35. Profiled here under the weapons desk standard: revenue concentration, lobbying and contract-performance controversies are documented from filings and audits; we do not infer war motives from revenue.",
+  "url": "/entities/lockheed-martin/"
+ },
+ {
+  "slug": "epa",
+  "title": "U.S. Environmental Protection Agency (institutional record)",
+  "kind": "Entity",
+  "type": "Agency",
+  "category": "air-environment",
+  "evidence": "Government finding",
+  "desc": "The federal regulator behind the leaded-petrol phase-down (upheld after industry litigation), the Lead and Copper Rule implicated in Flint, PFAS national primary drinking-water standards finalised in 2024 for several PFAS compounds, and the 2024 chrysotile asbestos ban with phase-outs. Its record contains both consequential regulation and documented enforcement failures (including EPA OIG findings on Flint).",
+  "url": "/entities/epa/"
+ },
+ {
+  "slug": "bill-gates",
+  "title": "Bill Gates (population statements record)",
+  "kind": "Entity",
+  "type": "Person",
+  "category": "food-agriculture",
+  "evidence": "Established fact",
+  "desc": "Philanthropist and Microsoft co-founder. Viral claims that Gates advocated reducing world population by 10–15% through vaccines misrepresent his 2010 TED talk 'Innovating to zero!': in context of a CO2 identity (CO2 = P×S×A×T), he argued better health, vaccines and reproductive-health services could lower the rate of population growth — because when fewer children die, parents typically choose smaller families. Fact-checks by AP and Full Fact assess the depopulation claim as false.",
+  "url": "/entities/bill-gates/"
+ },
+ {
+  "slug": "paul-ehrlich",
+  "title": "Paul R. Ehrlich (1932–2026)",
+  "kind": "Entity",
+  "type": "Person",
+  "category": "air-environment",
+  "evidence": "Peer-reviewed research",
+  "desc": "Stanford biologist, author of The Population Bomb (1968, with Anne Ehrlich). The book warned of mass starvation in the 1970s; the famines at that scale did not occur, in significant part because Green Revolution yield gains outpaced his assumptions. Ehrlich later acknowledged the scenarios were 'way off, especially in their timing' and that he under-emphasised consumption by the affluent and equity.",
+  "url": "/entities/paul-ehrlich/"
+ },
+ {
+  "slug": "elon-musk",
+  "title": "Elon Musk (pronatalist statements record)",
+  "kind": "Entity",
+  "type": "Person",
+  "category": "housing-poverty",
+  "evidence": "Established fact",
+  "desc": "Entrepreneur whose public statements run in the opposite direction to population-reduction advocacy: in 2022 he posted that 'population collapse due to low birth rates is a much bigger risk to civilization than global warming' (adding global warming is also a major risk), and has repeatedly warned about falling birth rates since. Documented on his own X account.",
+  "url": "/entities/elon-musk/"
+ },
+ {
+  "slug": "prince-philip",
+  "title": "Prince Philip, Duke of Edinburgh (statements record)",
+  "kind": "Entity",
+  "type": "Person",
+  "category": "air-environment",
+  "evidence": "Investigative journalism",
+  "desc": "Conservationist (WWF president 1961–1981) who in 1988 was quoted by Deutsche Presse-Agentur: 'In the event that I am reincarnated, I would like to return as a deadly virus, to contribute something to solving overpopulation.' A similar line appears in his 1986 foreword to If I Were an Animal ('I am tempted to ask for reincarnation as a particularly deadly virus'), reported by biographers and fact-checkers (Snopes assessed the claim that he said it as true, with sourcing caveats about conflated quotes).",
+  "url": "/entities/prince-philip/"
+ },
+ {
+  "slug": "thomas-malthus",
+  "title": "Thomas Malthus (1766–1834)",
+  "kind": "Entity",
+  "type": "Person",
+  "category": "food-agriculture",
+  "evidence": "Established fact",
+  "desc": "Author of An Essay on the Principle of Population (1798). Argued population tends to grow geometrically while food supply grows arithmetically, checked by famine, disease — and, in later editions, 'moral restraint' (delayed marriage). His framework was used in poor-law debates; modern demography rejects the fixed ratio as a law (the demographic transition and agricultural productivity broke the simple model), while retaining his core insight that population, consumption and resources interact.",
+  "url": "/entities/thomas-malthus/"
+ },
+ {
+  "slug": "china-one-child-policy",
+  "title": "China one-child policy (1979–2015)",
+  "kind": "Entity",
+  "type": "Policy",
+  "category": "housing-poverty",
+  "evidence": "Government finding",
+  "desc": "National policy that restricted most urban couples to one child, enforced through birth permits, fines and — documented by UN bodies, journalists and researchers — substantial coercive measures including forced abortions and sterilisations in many localities. Relaxed to two children in 2015 and to three in 2021 as ageing and sex-ratio imbalances mounted.",
+  "url": "/entities/china-one-child-policy/"
+ },
+ {
+  "slug": "india-emergency-sterilization",
+  "title": "India Emergency sterilisation campaign (1975–77)",
+  "kind": "Entity",
+  "type": "Policy / event",
+  "category": "housing-poverty",
+  "evidence": "Government finding",
+  "desc": "During the 1975–77 Emergency, India's family-planning programme under Sanjay Gandhi set sterilisation targets with strong administrative pressure and incentives/disincentives; more than eight million sterilisations were performed in 1976–77 alone per official programme histories, with widespread reports of coercion, particularly vasectomies among poor men. The programme's excesses contributed to the government's 1977 electoral defeat and a lasting distrust of target-driven family planning in India.",
+  "url": "/entities/india-emergency-sterilization/"
+ },
+ {
+  "slug": "us-eugenics-sterilization",
+  "title": "U.S. eugenics sterilisation laws (1907–1970s)",
+  "kind": "Entity",
+  "type": "Policy",
+  "category": "housing-poverty",
+  "evidence": "Established fact",
+  "desc": "More than 30 U.S. states enacted eugenic sterilisation laws; the Supreme Court upheld Virginia's law in Buck v. Bell (1927). Historians estimate tens of thousands of people — disproportionately poor, disabled, institutionalised, and Black, Latino and Native American people — were sterilised under state authority across the 20th century, with programmes in some states continuing into the 1970s.",
+  "url": "/entities/us-eugenics-sterilization/"
+ },
+ {
+  "slug": "population-and-power",
+  "title": "Population & Power — research programme",
+  "kind": "Entity",
+  "type": "Research programme",
+  "category": "housing-poverty",
+  "evidence": "Expert interpretation",
+  "desc": "This site's dedicated investigation into population-reduction rhetoric, voluntary stabilisation, coercive control and pronatalist counter-arguments. Its rule: quote accurately, date precisely, separate reducing future births voluntarily from harming existing people, and verify viral quotes before repeating them.",
+  "url": "/entities/population-and-power/"
+ },
+ {
+  "slug": "tobacco-playbook",
+  "title": "The Tobacco Playbook",
+  "kind": "Case File",
+  "type": "Investigation",
+  "category": "addictive-products",
+  "evidence": "Sourced investigation",
+  "desc": "For decades, cigarette companies publicly denied what their own documents showed privately: nicotine is addictive and smoking kills. Litigation forced the paper trail into public view, and the bill arrived in 1998.",
+  "url": "/case-files/tobacco-playbook/"
+ },
+ {
+  "slug": "opioids-purdue",
+  "title": "The Prescription Machine",
+  "kind": "Case File",
+  "type": "Investigation",
+  "category": "pharmaceuticals-healthcare",
+  "evidence": "Sourced investigation",
+  "desc": "How sales incentives scaled a crisis — and what Purdue Pharma admitted, twice, in federal court.",
+  "url": "/case-files/opioids-purdue/"
+ },
+ {
+  "slug": "leaded-petrol",
+  "title": "Leaded Petrol: The Original Externality",
+  "kind": "Case File",
+  "type": "Investigation",
+  "category": "chemicals-plastics",
+  "evidence": "Sourced investigation",
+  "desc": "A profitable additive, poisoned workers, a fifty-year phase-out — and the clearest proof that regulation can reverse an exposure.",
+  "url": "/case-files/leaded-petrol/"
+ },
+ {
+  "slug": "pfas-forever-chemicals",
+  "title": "Forever Chemicals",
+  "kind": "Case File",
+  "type": "Investigation",
+  "category": "chemicals-plastics",
+  "evidence": "Sourced investigation",
+  "desc": "PFAS: profits booked quarterly, persistence measured in decades, costs assigned to wells, bloodstreams and water bills.",
+  "url": "/case-files/pfas-forever-chemicals/"
+ },
+ {
+  "slug": "flint-water",
+  "title": "Flint: When the Water Budget Broke",
+  "kind": "Case File",
+  "type": "Investigation",
+  "category": "water-beverages",
+  "evidence": "Sourced investigation",
+  "desc": "A cost-saving source switch, missing corrosion control, and regulators who deferred — while a city's children drank the evidence.",
+  "url": "/case-files/flint-water/"
+ },
+ {
+  "slug": "asbestos-history",
+  "title": "Asbestos: The Material That Outlived Its Warnings",
+  "kind": "Case File",
+  "type": "Investigation",
+  "category": "chemicals-plastics",
+  "evidence": "Sourced investigation",
+  "desc": "Used for a century because it would not burn. It also would not leave lungs, court dockets, or city buildings.",
+  "url": "/case-files/asbestos-history/"
+ },
+ {
+  "slug": "exxon-climate-research",
+  "title": "Exxon Knew: Research, Doubt, Lobbying",
+  "kind": "Case File",
+  "type": "Investigation",
+  "category": "fossil-fuels-climate",
+  "evidence": "Sourced investigation",
+  "desc": "Internal climate research in the 1970s–80s acknowledged the warming risk in scientific terms. Public and lobbying activity thereafter told a different story. The documents let you compare them directly.",
+  "url": "/case-files/exxon-climate-research/"
+ },
+ {
+  "slug": "sugar-files",
+  "title": "The Sugar Files",
+  "kind": "Case File",
+  "type": "Investigation",
+  "category": "food-agriculture",
+  "evidence": "Sourced investigation",
+  "desc": "Undisclosed industry funding behind a landmark 1967 nutrition review — and the fifty-year shadow it cast over diet science.",
+  "url": "/case-files/sugar-files/"
+ },
+ {
+  "slug": "population-coercion-history",
+  "title": "When Population Policy Became Coercion",
+  "kind": "Case File",
+  "type": "Investigation",
+  "category": "housing-poverty",
+  "evidence": "Sourced investigation",
+  "desc": "Eugenics laws, Emergency-era sterilisations in India, and China’s one-child policy: three systems, three continents, one recurring mistake — treating people’s fertility as a state production target.",
+  "url": "/case-files/population-coercion-history/"
+ },
+ {
+  "slug": "attention-economy",
+  "title": "The Engagement Machine",
+  "kind": "Case File",
+  "type": "Investigation",
+  "category": "air-environment",
+  "evidence": "Sourced investigation",
+  "desc": "Internal research said teens were harmed. Growth targets said scale. What the leaked Facebook Files actually showed — and what remains genuinely contested.",
+  "url": "/case-files/attention-economy/"
+ },
+ {
+  "slug": "food-agriculture",
+  "title": "Food, Agriculture & Nutrition",
+  "kind": "Industry",
+  "type": "Desk",
+  "category": "food-agriculture",
+  "evidence": "—",
+  "desc": "Ultra-processed food, sugar, additives, pesticides, subsidies and marketing to children.",
+  "url": "/industries/food-agriculture/"
+ },
+ {
+  "slug": "water-beverages",
+  "title": "Water, Beverages & Drinking Water",
+  "kind": "Industry",
+  "type": "Desk",
+  "category": "water-beverages",
+  "evidence": "—",
+  "desc": "PFAS, lead, industrial discharge, bottled water and who pays for clean-up.",
+  "url": "/industries/water-beverages/"
+ },
+ {
+  "slug": "air-environment",
+  "title": "Air Pollution & Environmental Exposure",
+  "kind": "Industry",
+  "type": "Desk",
+  "category": "air-environment",
+  "evidence": "—",
+  "desc": "Particulate matter, vehicle and industrial emissions, and unequal exposure.",
+  "url": "/industries/air-environment/"
+ },
+ {
+  "slug": "addictive-products",
+  "title": "Tobacco, Nicotine, Alcohol & Addiction",
+  "kind": "Industry",
+  "type": "Desk",
+  "category": "addictive-products",
+  "evidence": "—",
+  "desc": "How addiction-based business models were built, defended and litigated.",
+  "url": "/industries/addictive-products/"
+ },
+ {
+  "slug": "pharmaceuticals-healthcare",
+  "title": "Pharmaceuticals & Healthcare",
+  "kind": "Industry",
+  "type": "Desk",
+  "category": "pharmaceuticals-healthcare",
+  "evidence": "—",
+  "desc": "Pricing, marketing, lobbying — and medicines that genuinely saved lives.",
+  "url": "/industries/pharmaceuticals-healthcare/"
+ },
+ {
+  "slug": "fossil-fuels-climate",
+  "title": "Fossil Fuels, Energy & Climate",
+  "kind": "Industry",
+  "type": "Desk",
+  "category": "fossil-fuels-climate",
+  "evidence": "—",
+  "desc": "Internal climate research, public doubt campaigns and externalised costs.",
+  "url": "/industries/fossil-fuels-climate/"
+ },
+ {
+  "slug": "chemicals-plastics",
+  "title": "Chemicals, Plastics & Consumer Products",
+  "kind": "Industry",
+  "type": "Desk",
+  "category": "chemicals-plastics",
+  "evidence": "—",
+  "desc": "PFAS, asbestos, solvents and endocrine disruptors: known, uncertain, contested.",
+  "url": "/industries/chemicals-plastics/"
+ },
+ {
+  "slug": "weapons-conflict",
+  "title": "Weapons, War & Conflict Economies",
+  "kind": "Industry",
+  "type": "Desk",
+  "category": "weapons-conflict",
+  "evidence": "—",
+  "desc": "Defence revenue, procurement, lobbying and documented profiteering.",
+  "url": "/industries/weapons-conflict/"
+ },
+ {
+  "slug": "housing-poverty",
+  "title": "Housing, Poverty & Preventable Deaths",
+  "kind": "Industry",
+  "type": "Desk",
+  "category": "housing-poverty",
+  "evidence": "—",
+  "desc": "Unsafe housing, medical debt, workplace safety and poverty-related mortality.",
+  "url": "/industries/housing-poverty/"
+ }
+]

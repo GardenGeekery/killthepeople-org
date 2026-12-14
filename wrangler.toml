@@ -1,0 +1,39 @@
+# KillThePeople.org — Cloudflare Worker (static assets + API in one deploy)
+name = "killthepeople-org"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+compatibility_flags = ["nodejs_compat"]
+
+[assets]
+directory = "./public"
+binding = "ASSETS"
+
+# Submissions storage (KV namespace "killthepeople-org", created 2026-12-13).
+# The account's D1 quota (10 databases) was exhausted at build time, so KV
+# stores reader submissions. The Worker also writes to D1 if a DB binding is
+# added later — see schema.sql. Do NOT point this at another site's database.
+[[kv_namespaces]]
+binding = "SUBMISSIONS"
+id = "0b612c6c894d48b9a16359c870d64499"
+
+# Optional D1 (enable when a slot frees — see schema.sql, then uncomment and
+# set the real database_id from `wrangler d1 create killthepeople-org`):
+# [[d1_databases]]
+# binding = "DB"
+# database_name = "killthepeople-org"
+# database_id = "REPLACE_AFTER_CREATE"
+
+[vars]
+PUBLIC_BASE_URL = "https://killthepeople.org"
+
+# Secrets (set with `wrangler secret put`, never committed):
+#   ADMIN_TOKEN — Bearer token for GET /api/admin/submissions
+
+# Custom domains: apex is canonical; www is 301-redirected by the Worker.
+routes = [
+  { pattern = "killthepeople.org", custom_domain = true },
+  { pattern = "www.killthepeople.org", custom_domain = true },
+]
+
+[observability]
+enabled = true

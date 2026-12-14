@@ -1,0 +1,13 @@
+{
+  "name": "killthepeople-org",
+  "private": true,
+  "type": "module",
+  "description": "KillThePeople.org — investigative research on corporate accountability, lobbying, environmental harm, case files and population policy (Cloudflare Worker + KV, optional D1)",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node scripts/build.mjs && node --test \"tests/*.test.js\"",
+    "dev": "npx wrangler@4.172.1 dev",
+    "deploy": "node scripts/build.mjs && npx wrangler@4.172.1 deploy"
+  },
+  "engines": { "node": ">=20" }
+}
