@@ -4,6 +4,15 @@ main = "src/index.js"
 compatibility_date = "2026-12-01"
 compatibility_flags = ["nodejs_compat"]
 
+# Custom domains: apex is canonical; www is 301-redirected by the Worker.
+# (Session 37: moved to true top level — previously this block sat under
+# [vars] and was parsed as vars.routes, i.e. ignored by wrangler; the
+# dashboard-attached domains carried production.)
+routes = [
+  { pattern = "killthepeople.org", custom_domain = true },
+  { pattern = "www.killthepeople.org", custom_domain = true },
+]
+
 [assets]
 directory = "./public"
 binding = "ASSETS"
@@ -28,12 +37,6 @@ PUBLIC_BASE_URL = "https://killthepeople.org"
 
 # Secrets (set with `wrangler secret put`, never committed):
 #   ADMIN_TOKEN — Bearer token for GET /api/admin/submissions
-
-# Custom domains: apex is canonical; www is 301-redirected by the Worker.
-routes = [
-  { pattern = "killthepeople.org", custom_domain = true },
-  { pattern = "www.killthepeople.org", custom_domain = true },
-]
 
 [observability]
 enabled = true
